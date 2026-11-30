@@ -1,6 +1,9 @@
+# ADDED   - python3-pybind11 for reasons to do with C. Patch to align-image-stack
+# REMOVED - ilmbase (now in openexr) and boost (now included in something else).
+
 app-id: com.github.PopoutApps.popout3d
 runtime: org.gnome.Platform
-runtime-version: '50'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: popout3d
 copy-icon: true
@@ -10,7 +13,7 @@ finish-args:
   - '--socket=wayland'
   - '--filesystem=home'
   - '--device=dri'
-  
+
 modules:
 
   - name: python3-pybind11
@@ -20,7 +23,7 @@ modules:
     sources:
       - type: file
         url: 'https://files.pythonhosted.org/packages/b3/06/c3a23c9a0263b136c519f033a58d4641e73065fefc7754e9667ec206d992/pybind11-3.0.4-py3-none-any.whl'
-        sha256: '961720ee652da51d531b7b2451a6bd2bc042b0106e6d9baa48ecb7d58034ce63'   
+        sha256: '961720ee652da51d531b7b2451a6bd2bc042b0106e6d9baa48ecb7d58034ce63'
   
   - name: python3-pillow
     buildsystem: simple
@@ -106,8 +109,10 @@ modules:
       - '-DCMAKE_POLICY_VERSION_MINIMUM=3.5'
     sources:
       - type: git
-        tag: v0.27.5
         url: 'https://github.com/Exiv2/exiv2.git'
+        tag: v0.27.5
+        #added to fix warning Sep2026
+        commit: 597526786f5e3d7cbd7bbe8278260a7c5dca94e1
     cleanup:
       - /bin
       - /share/man
@@ -117,7 +122,6 @@ modules:
     builddir: true
     sources:
       - type: archive
-        #url: https://sourceforge.net/projects/hugin/files/hugin/hugin-2023.0/hugin-2023.0.0.tar.bz2
         url: https://sourceforge.net/projects/hugin/files/hugin/hugin-2025.0/hugin-2025.0.1.tar.bz2
         sha256: 7cf8eb33a6a8848cc7f816faf4bc88389228883d5513136dccb5cb243912ab79
       - type: patch
@@ -153,6 +157,32 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: 'https://github.com/PopoutApps/popout3d/archive/refs/tags/v1.6.48.tar.gz'
-        sha256: '086c4f03de299516b922aa60b68189ab18ccf67c07e617c89c56433717aa0f8a'
+        url: 'https://github.com/PopoutApps/popout3d/archive/refs/tags/v1.7.00.tar.gz'
+        sha256: 'f3d301d8643dd856eef41f0ff8984c0323620dff5a4691b560f38bedfe123cbc'
 
+      #- type: file
+      #  path: /home/chris/git/popout3d/meson.build      
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d.py
+      #- type: file
+      #  path: /home/chris/git/popout3d/README.md
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d64x64.png
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d128x128.png
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d.desktop
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d.metainfo.xml
+      #- type: file
+      #  path: /home/chris/git/popout3d/blank.png
+      #- type: file
+      #  path: /home/chris/git/popout3d/diagram.png
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d_nl.mo
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d_de.mo
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d_es.mo
+      #- type: file
+      #  path: /home/chris/git/popout3d/popout3d_fr.mo
