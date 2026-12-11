@@ -157,32 +157,7 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: 'https://github.com/PopoutApps/popout3d/archive/refs/tags/v1.7.00.tar.gz'
-        sha256: '5b2ebd67539543ba4aa6f3cc3d3712832c5938beb8ddb16255eb0a9f10cd44bb'
-
-      #- type: file
-      #  path: /home/chris/git/popout3d/meson.build      
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d.py
-      #- type: file
-      #  path: /home/chris/git/popout3d/README.md
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d64x64.png
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d128x128.png
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d.desktop
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d.metainfo.xml
-      #- type: file
-      #  path: /home/chris/git/popout3d/blank.png
-      #- type: file
-      #  path: /home/chris/git/popout3d/diagram.png
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d_nl.mo
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d_de.mo
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d_es.mo
-      #- type: file
-      #  path: /home/chris/git/popout3d/popout3d_fr.mo
+        url: 'https://github.com/PopoutApps/popout3d/archive/refs/tags/v1.7.01.tar.gz'
+        sha256: '33678a8cfcc0fd6ad69d017b28537d9275b56d970274f2eb658da8a1418cc3e5'
+      #- type: dir
+      #  path: /home/chris/git/popout3d
