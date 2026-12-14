@@ -158,6 +158,6 @@ modules:
     sources:
       - type: archive
         url: 'https://github.com/PopoutApps/popout3d/archive/refs/tags/v1.7.01.tar.gz'
-        sha256: '2f6603e96750fd27c14036cf8b9f9c0fa7b74d68bed8ba9d34b29d3db916c031'
+        sha256: 'b0afadc158d5eb432410e9dcdfbf8fdd0332f9e01db4f41bac68294f7c56f00c'
       #- type: dir
       #  path: /home/chris/git/popout3d
